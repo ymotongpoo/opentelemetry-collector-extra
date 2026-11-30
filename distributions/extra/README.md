@@ -98,8 +98,8 @@ enabling the snippets. State is stored under `/var/lib/otelcol-extra/weather`.
 See the [weather guide](../../examples/weather-README.md) for delivery,
 correction handling, source attribution, and Cloud retention requirements.
 
-Use Go 1.27.3. Build scripts select it with `GOTOOLCHAIN` without changing the host's default Go.
-Collector modules remain at v0.163.0 / stable v1.69.0.
+Use Go 1.27.4. Build scripts select it with `GOTOOLCHAIN` without changing the host's default Go.
+Collector modules remain at v0.166.0 / stable v1.72.0.
 
 ```sh
 make build validate

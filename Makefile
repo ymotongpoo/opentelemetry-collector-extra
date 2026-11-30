@@ -1,7 +1,7 @@
-OCB_VERSION := v0.163.0
+OCB_VERSION := v0.166.0
 VERSION ?= 0.4.0
 ARCH ?= $(shell dpkg --print-architecture)
-export GOTOOLCHAIN := go1.27.3
+export GOTOOLCHAIN := go1.27.4
 
 .PHONY: build test vet generate validate collector-build deb
 collector-build:

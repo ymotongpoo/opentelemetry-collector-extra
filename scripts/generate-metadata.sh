@@ -8,7 +8,7 @@ trap 'rm -rf "$tool_dir"' EXIT HUP INT TERM
 (
   cd "$tool_dir"
   go mod init local/metadata-tools
-  go get go.opentelemetry.io/collector/cmd/mdatagen@v0.163.0
+  go get go.opentelemetry.io/collector/cmd/mdatagen@v0.166.0
   go build -o "$tool_dir/mdatagen" go.opentelemetry.io/collector/cmd/mdatagen
 )
 if [ "$#" -eq 0 ]; then

@@ -25,7 +25,7 @@ The [weather history example](examples/weather-README.md) combines the two weath
 
 ## Build and test
 
-Use Go **1.27.3**. `make` selects this toolchain without changing the global Go installation. The distribution uses Collector `v0.163.0` and its stable API modules at `v1.69.0`.
+Use Go **1.27.4**. `make` selects this toolchain without changing the global Go installation. The distribution uses Collector `v0.166.0` and its stable API modules at `v1.72.0`.
 
 ```sh
 make build
@@ -40,7 +40,7 @@ The receiver tests use local HTTP/WebSocket servers and fake clients. SwitchBot 
 To build the checked-in generated sources without regenerating them:
 
 ```sh
-GOTOOLCHAIN=go1.27.3 go build -o otelcol-extra .
+GOTOOLCHAIN=go1.27.4 go build -o otelcol-extra .
 ```
 
 `make generate` regenerates the custom components' metadata with the pinned generator.
