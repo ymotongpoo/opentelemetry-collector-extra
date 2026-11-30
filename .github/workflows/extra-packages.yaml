@@ -33,6 +33,7 @@ on:
       - 'scripts/test-deb.sh'
       - 'scripts/test-systemd.sh'
       - 'scripts/test-credentials.py'
+  workflow_dispatch:
 
 permissions:
   contents: read

@@ -45,6 +45,8 @@ GOTOOLCHAIN=go1.27.4 go build -o otelcol-extra .
 
 `make generate` regenerates the custom components' metadata with the pinned generator.
 
+After changing a dependency in any component module, run `./scripts/sync-modules.sh`. It tidies every module and regenerates the root `go.mod`, `go.sum` and distribution sources with the Collector Builder. The Renovate module sync workflow runs it on Renovate branches.
+
 
 ## Receive message statistics
 
