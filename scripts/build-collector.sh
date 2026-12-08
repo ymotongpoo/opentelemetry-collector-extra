@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")/.."
-export GOTOOLCHAIN=go1.27.4
+export GOTOOLCHAIN=go1.27.5
 version="${1:-0.4.0}"
 arch="${2:-$(dpkg --print-architecture)}"
 case "$arch" in amd64|arm64) ;; *) echo 'unsupported architecture' >&2; exit 1 ;; esac
