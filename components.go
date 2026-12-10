@@ -69,7 +69,7 @@ func components() (otelcol.Factories, error) {
 		return otelcol.Factories{}, err
 	}
 	factories.ReceiverModules = makeModulesMap(factories.Receivers, map[component.Type]string{
-		otlpreceiver.NewFactory().Type(): "go.opentelemetry.io/collector/receiver/otlpreceiver v0.166.0",
+		otlpreceiver.NewFactory().Type(): "go.opentelemetry.io/collector/receiver/otlpreceiver v1.73.0",
 		prometheusreceiver.NewFactory().Type(): "github.com/open-telemetry/opentelemetry-collector-contrib/receiver/prometheusreceiver v0.166.0",
 		discordreceiver.NewFactory().Type(): "github.com/ymotongpoo/opentelemetry-collector-extra/receiver/discordreceiver v0.0.0",
 		slackreceiver.NewFactory().Type(): "github.com/ymotongpoo/opentelemetry-collector-extra/receiver/slackreceiver v0.0.0",
