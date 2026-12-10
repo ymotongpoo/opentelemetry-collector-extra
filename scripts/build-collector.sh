@@ -9,6 +9,6 @@ printf '%s\n' "$version" | LC_ALL=C grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$' || exit 
 # One manifest defines both development and packaged components.
 mkdir -p build
 sed "s/^  version: .*/  version: $version/" otelcol-builder.yaml > build/otelcol-builder.yaml
-go run go.opentelemetry.io/collector/cmd/builder@v0.166.0 --config=build/otelcol-builder.yaml --skip-compilation
+go run go.opentelemetry.io/collector/cmd/builder@v0.167.0 --config=build/otelcol-builder.yaml --skip-compilation
 mkdir -p build/extra
 GOOS=linux GOARCH="$arch" CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o build/extra/otelcol-extra .
