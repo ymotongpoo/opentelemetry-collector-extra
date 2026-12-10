@@ -1,4 +1,4 @@
-OCB_VERSION := v0.166.0
+OCB_VERSION := v0.167.0
 VERSION ?= 0.4.0
 ARCH ?= $(shell dpkg --print-architecture)
 export GOTOOLCHAIN := go1.27.4
