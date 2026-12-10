@@ -20,7 +20,7 @@ dist:
   version: 0.4.0
 
 receivers:
-  - gomod: go.opentelemetry.io/collector/receiver/otlpreceiver v0.166.0
+  - gomod: go.opentelemetry.io/collector/receiver/otlpreceiver v1.73.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/prometheusreceiver v0.166.0
   - gomod: github.com/ymotongpoo/opentelemetry-collector-extra/receiver/discordreceiver v0.0.0
   - gomod: github.com/ymotongpoo/opentelemetry-collector-extra/receiver/slackreceiver v0.0.0
